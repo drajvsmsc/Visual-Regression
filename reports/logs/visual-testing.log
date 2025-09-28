@@ -1,0 +1,19 @@
+2025-09-28 15:09:44.117 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:09:46.672 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:09:46.729 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 1.879%
+2025-09-28 15:09:46.744 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-09-46.png
+2025-09-28 15:09:46.745 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 1.879% (Threshold: 0.001%)
+2025-09-28 15:12:35.527 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:12:38.119 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:12:38.174 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 0.854%
+2025-09-28 15:12:38.190 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-12-38.png
+2025-09-28 15:12:38.190 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 0.854% (Threshold: 0.001%)
+2025-09-28 15:13:48.333 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:13:50.864 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:13:50.910 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: false | Diff Percentage: 0.000%
+2025-09-28 15:13:50.910 [main] INFO  com.automation.utils.VisualTestUtils - Full Page Visual Comparison PASSED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 0.000% (Within Threshold: 0.001%)
+2025-09-28 15:15:02.514 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:15:05.085 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:15:05.142 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 4.359%
+2025-09-28 15:15:05.157 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-15-05.png
+2025-09-28 15:15:05.157 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 4.359% (Threshold: 0.001%)

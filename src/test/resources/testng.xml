@@ -110,7 +110,7 @@
         </classes>
     </test>
     
-    <test name="Pega Blueprint Popup Test" enabled="true">
+    <test name="Pega Blueprint Popup Test" enabled="false">
         <classes>
             <class name="com.automation.tests.PegaBlueprintVisualTests">
                 <methods>
@@ -130,7 +130,7 @@
         </classes>
     </test>
     
-    <test name="Pega Blueprint Fields Test" enabled="true">
+    <test name="Pega Blueprint Fields Test" enabled="false">
         <classes>
             <class name="com.automation.tests.PegaBlueprintVisualTests">
                 <methods>

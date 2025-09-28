@@ -1,19 +1,132 @@
-2025-09-27 19:13:24.750 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
-2025-09-27 19:13:24.805 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-27_19-13-24.html
-2025-09-27 19:13:24.805 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
-2025-09-27 19:13:24.814 [main] INFO  com.automation.base.BaseTest - Setting up test method...
-2025-09-27 19:13:56.235 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
-2025-09-27 19:13:56.274 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
-2025-09-27 19:13:56.275 [main] INFO  com.automation.base.BaseTest - Setting up test method...
-2025-09-27 19:13:56.890 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
-2025-09-27 19:13:57.067 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
-2025-09-27 19:13:57.067 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
-2025-09-27 19:13:57.076 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
-2025-09-27 19:13:57.079 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
-2025-09-27 19:13:57.079 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
-2025-09-27 19:14:27.096 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
-2025-09-27 19:14:27.184 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
-2025-09-27 19:14:27.185 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
-2025-09-27 19:14:27.187 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
-2025-09-27 19:14:27.293 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
-2025-09-27 19:14:27.293 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
+2025-09-28 15:09:11.437 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
+2025-09-28 15:09:11.492 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-28_15-09-11.html
+2025-09-28 15:09:11.492 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
+2025-09-28 15:09:11.502 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:09:13.331 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:09:13.372 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:09:13.374 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:09:14.071 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:09:14.261 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:09:14.261 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
+2025-09-28 15:09:14.266 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
+2025-09-28 15:09:14.267 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
+2025-09-28 15:09:14.267 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
+2025-09-28 15:09:17.706 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:09:17.707 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Pega Blueprint test method setup completed.
+2025-09-28 15:09:17.708 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Starting Test 3: Login Page Full Visual Testing
+2025-09-28 15:09:17.729 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:09:19.730 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Build Blueprint button
+2025-09-28 15:09:22.012 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Build Blueprint button clicked successfully
+2025-09-28 15:09:22.013 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Login button
+2025-09-28 15:09:25.991 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Login button clicked successfully
+2025-09-28 15:09:31.025 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - Login page loaded successfully
+2025-09-28 15:09:44.117 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:09:46.672 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:09:46.729 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 1.879%
+2025-09-28 15:09:46.744 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-09-46.png
+2025-09-28 15:09:46.745 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 1.879% (Threshold: 0.001%)
+2025-09-28 15:09:46.750 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
+2025-09-28 15:09:46.859 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
+2025-09-28 15:09:46.860 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
+2025-09-28 15:09:46.862 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
+2025-09-28 15:09:46.965 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
+2025-09-28 15:09:46.965 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
+2025-09-28 15:11:53.978 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
+2025-09-28 15:11:54.025 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-28_15-11-53.html
+2025-09-28 15:11:54.025 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
+2025-09-28 15:11:54.033 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:11:55.051 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:11:55.086 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:11:55.089 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:11:55.760 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:11:55.962 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:11:55.962 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
+2025-09-28 15:11:55.970 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
+2025-09-28 15:11:55.973 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
+2025-09-28 15:11:55.973 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
+2025-09-28 15:12:07.554 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:12:07.555 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Pega Blueprint test method setup completed.
+2025-09-28 15:12:07.555 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Starting Test 3: Login Page Full Visual Testing
+2025-09-28 15:12:07.565 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:12:09.570 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Build Blueprint button
+2025-09-28 15:12:11.692 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Build Blueprint button clicked successfully
+2025-09-28 15:12:11.692 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Login button
+2025-09-28 15:12:17.448 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Login button clicked successfully
+2025-09-28 15:12:22.481 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - Login page loaded successfully
+2025-09-28 15:12:35.527 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:12:38.119 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:12:38.174 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 0.854%
+2025-09-28 15:12:38.190 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-12-38.png
+2025-09-28 15:12:38.190 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 0.854% (Threshold: 0.001%)
+2025-09-28 15:12:38.197 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
+2025-09-28 15:12:38.301 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
+2025-09-28 15:12:38.301 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
+2025-09-28 15:12:38.303 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
+2025-09-28 15:12:38.410 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
+2025-09-28 15:12:38.410 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
+2025-09-28 15:13:16.519 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
+2025-09-28 15:13:16.566 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-28_15-13-16.html
+2025-09-28 15:13:16.566 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
+2025-09-28 15:13:16.573 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:13:17.608 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:13:17.636 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:13:17.638 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:13:18.387 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:13:18.568 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:13:18.569 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
+2025-09-28 15:13:18.576 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
+2025-09-28 15:13:18.578 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
+2025-09-28 15:13:18.578 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
+2025-09-28 15:13:22.191 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:13:22.192 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Pega Blueprint test method setup completed.
+2025-09-28 15:13:22.192 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Starting Test 3: Login Page Full Visual Testing
+2025-09-28 15:13:22.201 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:13:24.206 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Build Blueprint button
+2025-09-28 15:13:26.467 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Build Blueprint button clicked successfully
+2025-09-28 15:13:26.467 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Login button
+2025-09-28 15:13:30.208 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Login button clicked successfully
+2025-09-28 15:13:35.241 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - Login page loaded successfully
+2025-09-28 15:13:48.333 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:13:50.864 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:13:50.910 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: false | Diff Percentage: 0.000%
+2025-09-28 15:13:50.910 [main] INFO  com.automation.utils.VisualTestUtils - Full Page Visual Comparison PASSED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 0.000% (Within Threshold: 0.001%)
+2025-09-28 15:13:50.915 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Test 3 completed successfully: Login page full visual test passed
+2025-09-28 15:13:50.916 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
+2025-09-28 15:13:51.021 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
+2025-09-28 15:13:51.021 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
+2025-09-28 15:13:51.023 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
+2025-09-28 15:13:51.130 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
+2025-09-28 15:13:51.130 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
+2025-09-28 15:14:29.187 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
+2025-09-28 15:14:29.233 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-28_15-14-29.html
+2025-09-28 15:14:29.233 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
+2025-09-28 15:14:29.241 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:14:30.273 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:14:30.312 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:14:30.314 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-28 15:14:30.982 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-28 15:14:31.176 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-28 15:14:31.176 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
+2025-09-28 15:14:31.182 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
+2025-09-28 15:14:31.185 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
+2025-09-28 15:14:31.185 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
+2025-09-28 15:14:35.384 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:14:35.385 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Pega Blueprint test method setup completed.
+2025-09-28 15:14:35.386 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Starting Test 3: Login Page Full Visual Testing
+2025-09-28 15:14:35.393 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Page loaded successfully
+2025-09-28 15:14:37.397 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Build Blueprint button
+2025-09-28 15:14:39.917 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Build Blueprint button clicked successfully
+2025-09-28 15:14:39.917 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Attempting to click Login button
+2025-09-28 15:14:44.436 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Login button clicked successfully
+2025-09-28 15:14:49.453 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - Login page loaded successfully
+2025-09-28 15:15:02.514 [main] INFO  com.automation.utils.VisualTestUtils - Starting full page visual comparison for: PegaBlueprint_LoginPage_FullPage
+2025-09-28 15:15:05.085 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-actual/PegaBlueprint_LoginPage_FullPage_actual.png
+2025-09-28 15:15:05.142 [main] INFO  com.automation.utils.VisualTestUtils - Visual comparison completed for: PegaBlueprint_LoginPage_FullPage | Has Differences: true | Diff Percentage: 4.359%
+2025-09-28 15:15:05.157 [main] DEBUG com.automation.utils.VisualTestUtils - Image saved: /Users/rajvsmsc/ai_completion/visualRegression/reports/visual-diff/PegaBlueprint_LoginPage_FullPage_diff_2025-09-28_15-15-05.png
+2025-09-28 15:15:05.157 [main] ERROR com.automation.utils.VisualTestUtils - Full Page Visual Comparison FAILED for 'PegaBlueprint_LoginPage_FullPage'. Diff Percentage: 4.359% (Threshold: 0.001%)
+2025-09-28 15:15:05.162 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
+2025-09-28 15:15:05.264 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
+2025-09-28 15:15:05.264 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
+2025-09-28 15:15:05.266 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
+2025-09-28 15:15:05.361 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
+2025-09-28 15:15:05.361 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
