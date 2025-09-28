@@ -1,0 +1,19 @@
+2025-09-27 19:13:24.750 [main] INFO  com.automation.base.BaseTest - Setting up test suite...
+2025-09-27 19:13:24.805 [main] INFO  com.automation.base.BaseTest - ExtentReports initialized. Report will be generated at: /Users/rajvsmsc/ai_completion/visualRegression/reports/TestReport_2025-09-27_19-13-24.html
+2025-09-27 19:13:24.805 [main] INFO  com.automation.base.BaseTest - Test suite setup completed.
+2025-09-27 19:13:24.814 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-27 19:13:56.235 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-27 19:13:56.274 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-27 19:13:56.275 [main] INFO  com.automation.base.BaseTest - Setting up test method...
+2025-09-27 19:13:56.890 [main] INFO  com.automation.base.BaseTest - WebDriver initialized successfully for browser: chrome
+2025-09-27 19:13:57.067 [main] INFO  com.automation.base.BaseTest - WebDriver configured with timeouts and window settings
+2025-09-27 19:13:57.067 [main] INFO  com.automation.tests.PegaBlueprintVisualTests - Setting up Pega Blueprint visual test method...
+2025-09-27 19:13:57.076 [main] INFO  com.automation.pages.PegaBlueprintHomePage - PegaBlueprintHomePage initialized
+2025-09-27 19:13:57.079 [main] INFO  com.automation.pages.PegaBlueprintLoginPage - PegaBlueprintLoginPage initialized
+2025-09-27 19:13:57.079 [main] INFO  com.automation.pages.PegaBlueprintHomePage - Navigating to Pega Blueprint homepage: https://www.pega.com/blueprint
+2025-09-27 19:14:27.096 [main] INFO  com.automation.base.BaseTest - Tearing down test method...
+2025-09-27 19:14:27.184 [main] INFO  com.automation.base.BaseTest - WebDriver closed successfully
+2025-09-27 19:14:27.185 [main] INFO  com.automation.base.BaseTest - Test method teardown completed.
+2025-09-27 19:14:27.187 [main] INFO  com.automation.base.BaseTest - Tearing down test suite...
+2025-09-27 19:14:27.293 [main] INFO  com.automation.base.BaseTest - ExtentReports flushed successfully
+2025-09-27 19:14:27.293 [main] INFO  com.automation.base.BaseTest - Test suite teardown completed.
